@@ -42,10 +42,6 @@ jobs:
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
-        with:
-          # Auto-enable Pages (set Source to "GitHub Actions") so this runs
-          # without a manual repo-settings step on first deploy.
-          enablement: true
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
